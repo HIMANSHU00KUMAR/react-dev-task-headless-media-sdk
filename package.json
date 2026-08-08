@@ -1,0 +1,22 @@
+{
+  "name": "headless-media-sdk-workspace",
+  "private": true,
+  "workspaces": [
+    "media-core",
+    "media-react",
+    "media-native",
+    "media-ui-react",
+    "media-ui-native",
+    "media-app"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=media-app",
+    "build": "npm run build --workspaces --if-present",
+    "lint": "eslint media-*/src",
+    "format": "prettier --write \"media-*/src/**/*.{ts,tsx}\""
+  },
+  "devDependencies": {
+    "typescript": "^5.2.2",
+    "prettier": "^3.0.3"
+  }
+}
